@@ -1,0 +1,9 @@
+body{
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+#loading{
+    font-weight: bold;
+    color: blue;
+}

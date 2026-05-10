@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>family diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>family diary</h1>
+
+    <form id="diary-form">
+        <div>
+            <label for="title">title</label><br>
+            <input type="text" id="title" name="title">
+        </div>
+
+        <br>
+
+        <div>
+             <label for="content">content</label><br>
+             <textarea id="content" name="content" rows="6"></textarea>
+        </div>
+
+        <br>
+
+        <button type="submit">post</button>
+    </form>
+
+    <hr>
+
+    <button id="reload">reload</button>
+
+    <div id="loading">loading...</div>
+    <div id="diary-list"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
